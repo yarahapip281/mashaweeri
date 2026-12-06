@@ -199,3 +199,7 @@ button { font-family: inherit; }
 .endscr .payrow .row-label { font-size: 15px; font-weight: 700; }
 .endscr .payrow .row-fi input { font-size: 22px; font-weight: 800; width: 120px; text-align: center; }
 .endscr .fine { text-align: center; margin: 8px 14px 0; }
+
+/* v28: quote waiting-hours row sits with the other fields */
+.quote .waitrow { margin: 0 14px; background: #fff; border-radius: 14px; padding: 10px 12px; }
+.quote .waitrow .row-fi input { width: 84px; text-align: center; font-size: 18px; font-weight: 700; }
