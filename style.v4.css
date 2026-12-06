@@ -193,3 +193,9 @@ button { font-family: inherit; }
 .pin .row-fi input { width: 100%; height: 58px; text-align: center; font-size: 28px; font-weight: 800; letter-spacing: 12px; border-radius: 14px; }
 .pin .start { margin-top: 4px; }
 .pin .myloc { min-height: 48px; font-size: 15px; }
+
+/* v26: end screen — «ما تم دفعه» field */
+.endscr .payrow { margin: 10px 14px 0; background: #fff; border-radius: 16px; padding: 12px 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.endscr .payrow .row-label { font-size: 15px; font-weight: 700; }
+.endscr .payrow .row-fi input { font-size: 22px; font-weight: 800; width: 120px; text-align: center; }
+.endscr .fine { text-align: center; margin: 8px 14px 0; }
