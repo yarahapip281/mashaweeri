@@ -125,3 +125,23 @@ button { font-family: inherit; }
 .endrow span { font-size: 15px; color: #6b7280; }
 .endrow b { font-size: 26px; font-weight: 900; color: #111827; }
 .endscr .fare { margin-top: 12px; }
+
+/* ---- v13: trip log ---- */
+.log-head { justify-content: space-between; }
+.logtitle { font-size: 18px; color: #111827; }
+.log-empty { text-align: center; margin-top: 40px; }
+.daycard { margin: 12px 14px 0; background: #fff; border-radius: 18px; box-shadow: 0 1px 3px rgba(16,24,40,.06); overflow: hidden; }
+.dayhead { background: #26374d; color: #fff; font-size: 15px; font-weight: 800; padding: 11px 14px; }
+.daytrips { padding: 4px 14px; }
+.tline { display: flex; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #f1f3f5; font-size: 13.5px; color: #4b5563; }
+.tline:last-child { border-bottom: 0; }
+.tdest { flex: 1; min-width: 0; font-size: 14.5px; color: #111827; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tnum { white-space: nowrap; color: #6b7280; }
+.tmoney { white-space: nowrap; color: #15803d; font-size: 15px; }
+.daytot { padding: 6px 14px 12px; background: #fbfcfd; }
+.drow { display: flex; justify-content: space-between; font-size: 14px; color: #4b5563; padding: 4px 0; }
+.drow b { color: #111827; }
+.drow.big { border-bottom: 1px solid #eef1f4; padding-bottom: 8px; margin-bottom: 4px; font-size: 15px; }
+.drow.big b { font-size: 19px; color: #111827; }
+.drow.profit { border-top: 1px solid #eef1f4; margin-top: 6px; padding-top: 8px; font-size: 15px; }
+.drow.profit b { color: #15803d; font-size: 19px; }
