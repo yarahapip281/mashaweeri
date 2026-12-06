@@ -185,3 +185,11 @@ button { font-family: inherit; }
 /* v21: quote = two fields + green استعلام button, results only after pressing */
 .quote .fare { margin: 2px 0 0; }
 .start:disabled { opacity: .72; }
+
+/* v25: PIN screen — big, centered 6-digit boxes */
+.pin .row { flex-direction: column; align-items: stretch; gap: 8px; }
+.pin .row-label { text-align: right; font-size: 15px; font-weight: 700; color: #1b1f24; }
+.pin .row-fi { width: 100%; }
+.pin .row-fi input { width: 100%; height: 58px; text-align: center; font-size: 28px; font-weight: 800; letter-spacing: 12px; border-radius: 14px; }
+.pin .start { margin-top: 4px; }
+.pin .myloc { min-height: 48px; font-size: 15px; }
