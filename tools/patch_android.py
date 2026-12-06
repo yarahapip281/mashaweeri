@@ -13,7 +13,10 @@ open(m, 'w').write(s)
 
 g = 'android/app/build.gradle'
 s = open(g).read()
-s = s.replace('versionCode 1', 'versionCode 53').replace('versionName "1.0"', 'versionName "1.53"')
+import re as _re
+_v = int((_re.search(r'app\.v(\d+)\.js', open('index.html').read()) or [0, '0'])[1])
+s = _re.sub(r'versionCode \d+', 'versionCode %d' % _v, s, count=1)
+s = _re.sub(r'versionName "[^"]*"', 'versionName "1.%d"' % _v, s, count=1)
 if 'signingConfigs' not in s:
     sign = """    signingConfigs {
         release {
