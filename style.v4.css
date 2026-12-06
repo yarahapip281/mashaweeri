@@ -107,3 +107,15 @@ button { font-family: inherit; }
 .track { position: static; display: inline-block; }
 .backmap { position: static; }
 .tip { text-align: center; padding: 0 20px; }
+
+/* ---- v13: no money during the trip, arrival button, end screen ---- */
+.arrive { margin: 12px 14px 0; min-height: 60px; border: 0; border-radius: 16px; background: #1a73e8; color: #fff; font-size: 19px; font-weight: 800; box-shadow: 0 4px 12px rgba(26,115,232,.28); }
+.arrived { margin: 12px 14px 0; background: #e8f5ec; border: 1px solid #bfe3cb; border-radius: 16px; padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.arrived-txt { display: flex; flex-direction: column; gap: 3px; }
+.arrived-txt b { color: #15803d; font-size: 16px; }
+.arrived-txt span { font-size: 13.5px; color: #4b5563; }
+.undo { border: 1px solid #c7ccd3; background: #fff; border-radius: 10px; padding: 8px 10px; font-size: 12.5px; color: #374151; }
+.track.done { background: #1f9d55; }
+.endscr .head { justify-content: center; }
+.endtitle { font-size: 18px; color: #15803d; }
+.wideg { margin: 10px 14px 0; }
