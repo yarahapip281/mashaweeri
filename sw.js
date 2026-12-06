@@ -1,5 +1,5 @@
-const CACHE = 'mashaweeri-v41';
-const SHELL = ['./', 'index.html', 'app.v48.js', 'style.v4.css?v=48', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'assets/login.webp', 'assets/owner.webp', 'assets/home.webp', 'assets/trip.webp', 'assets/end.webp', 'assets/log.webp', 'assets/quote.webp', 'assets/users.webp', 'assets/settings.webp'];
+const CACHE = 'mashaweeri-v42';
+const SHELL = ['./', 'index.html', 'app.v49.js', 'style.v4.css?v=49', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'assets/login.webp', 'assets/owner.webp', 'assets/home.webp', 'assets/trip.webp', 'assets/end.webp', 'assets/log.webp', 'assets/quote.webp', 'assets/users.webp', 'assets/settings.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
