@@ -416,3 +416,30 @@ body { background: #eef2f1; }
   background-repeat: no-repeat;
   background-position: center;
 }
+
+/* ---- v51: radar alert ---- */
+.radar-warn{position:fixed;left:10px;right:10px;top:14px;z-index:99;background:#c81e1e;color:#fff;border-radius:18px;padding:16px 14px;box-shadow:0 10px 30px rgba(0,0,0,.45);text-align:center;animation:rpulse .8s ease-in-out infinite alternate}
+@keyframes rpulse{from{transform:scale(1)}to{transform:scale(1.03)}}
+.radar-warn .rw-ico{font-size:34px;line-height:1}
+.radar-warn .rw-txt{font-size:26px;font-weight:800;margin-top:6px}
+.radar-warn .rw-over{font-size:18px;font-weight:700;margin-top:8px;background:#7a0f0f;border-radius:10px;padding:6px 8px}
+.herecam{width:100%;margin-top:10px;background:#1f3b63;color:#fff;border:0;border-radius:14px;padding:14px;font-size:17px;font-weight:700}
+.radartoggle{display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:16px;font-weight:600;margin:6px 0 12px}
+.radartoggle input{width:22px;height:22px}
+.radarrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0}
+.radarrow .rlabel{font-size:15px;color:#41546e}
+.rbtns{display:flex;gap:6px}
+.rbtn{background:#eef2f8;color:#1f3b63;border:1px solid #d7dfeb;border-radius:10px;padding:8px 10px;font-size:14px;font-weight:700}
+.rbtn.on{background:#1f3b63;color:#fff;border-color:#1f3b63}
+.camlist{list-style:none;padding:0;margin:6px 0 0}
+.camlist li{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 0;border-bottom:1px solid #eef2f8;font-size:14px}
+.camdel{background:#fdecec;color:#b32020;border:0;border-radius:8px;padding:6px 10px;font-weight:700}
+.sub2{font-size:15px;margin:14px 0 4px}
+.attr{opacity:.7;font-size:12px;margin-top:10px}
+
+/* ---- v52: one account's data at a time ---- */
+.viewbanner{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;background:#1f3b63;color:#fff;padding:10px 12px;font-size:14px;border-radius:0 0 14px 14px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.viewbanner b{font-weight:800}
+.viewbanner button{background:#fff;color:#1f3b63;border:0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:800}
+.openbtn{background:#e8f1ff;color:#1f3b63;border:1px solid #cddffb;border-radius:9px;padding:7px 9px;font-size:12px;font-weight:800}
+.openmsg{position:fixed;left:12px;right:12px;bottom:80px;z-index:70;background:#b32020;color:#fff;border-radius:12px;padding:12px;text-align:center;font-size:14px;font-weight:700}
