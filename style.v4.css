@@ -388,13 +388,13 @@ body { background: #eef2f1; }
 /* v45: real car photos behind every screen, with a readable overlay on top */
 .screen, .authwrap { background-size: cover; background-position: center; background-repeat: no-repeat; }
 .screen.home { background-color: #e9f1f0; background-image: linear-gradient(rgba(255,255,255,.76), rgba(255,255,255,.87)), url('assets/home.webp'); }
-.screen.trip { background-color: #e2f0e9; background-image: linear-gradient(rgba(255,255,255,.76), rgba(255,255,255,.87)), url('assets/trip.webp'); }
-.screen.endscr { background-color: #eef4ec; background-image: linear-gradient(rgba(255,255,255,.78), rgba(255,255,255,.88)), url('assets/end.webp'); }
+.screen.trip { background-color: #e2f0e9; background-image: linear-gradient(rgba(255,255,255,.86), rgba(255,255,255,.92)), url('assets/trip.webp'); }
+.screen.endscr { background-color: #eef4ec; background-image: linear-gradient(rgba(255,255,255,.70), rgba(255,255,255,.84)), url('assets/end.webp'); }
 .screen.log { background-color: #eaf0f8; background-image: linear-gradient(rgba(255,255,255,.79), rgba(255,255,255,.88)), url('assets/log.webp'); }
 .screen.quote { background-color: #e4f1ee; background-image: linear-gradient(rgba(255,255,255,.78), rgba(255,255,255,.88)), url('assets/quote.webp'); }
 .screen.users { background-color: #eee9f7; background-image: linear-gradient(rgba(255,255,255,.79), rgba(255,255,255,.88)), url('assets/users.webp'); }
 .screen.settings { background-color: #f2eee5; background-image: linear-gradient(rgba(255,255,255,.78), rgba(255,255,255,.88)), url('assets/settings.webp'); }
-.screen.waitscr { background-color: #eef1e8; background-image: linear-gradient(rgba(255,255,255,.76), rgba(255,255,255,.87)), url('assets/trip.webp'); }
+.screen.waitscr { background-color: #eef1e8; background-image: linear-gradient(rgba(255,255,255,.84), rgba(255,255,255,.90)), url('assets/trip.webp'); }
 .authwrap { background-color: #101a24; background-image: linear-gradient(rgba(9,17,27,.62), rgba(9,17,27,.74)), url('assets/login.webp'); }
 .authwrap.owner { background-image: linear-gradient(rgba(9,17,27,.62), rgba(9,17,27,.74)), url('assets/owner.webp'); }
 
