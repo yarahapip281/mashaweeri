@@ -24,7 +24,9 @@ jobs:
       - name: web files into the app
         run: |
           mkdir -p www/assets
-          cp index.html app.v53.js style.v4.css manifest.webmanifest www/
+          APP=$(grep -o 'app\.v[0-9]*\.js' index.html | head -1)
+          echo "app bundle: $APP"
+          cp index.html "$APP" style.v4.css manifest.webmanifest www/
           cp icon-192.png icon-512.png www/ || true
           cp -r assets/. www/assets/
           ls -la www | head -20
