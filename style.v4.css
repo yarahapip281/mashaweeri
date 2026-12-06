@@ -309,3 +309,16 @@ button { font-family: inherit; }
 .navbtn .navtx { font-size: 10.5px; line-height: 1.25; font-weight: 600; }
 .navbtn.on { color: #2f8f4e; }
 .navbtn.on .navic { transform: translateY(-1px); }
+
+/* v41: a quiet background for every screen — numbers and white cards stay on top */
+body { background: #eef2f1; }
+.screen { min-height: 100vh; }
+.screen.home { background: radial-gradient(120% 70% at 50% 0%, #f4faf6 0%, #eef5f3 45%, #e9f1f4 100%); }
+.screen.settings { background: linear-gradient(180deg, #fbf8f2 0%, #f4f0e7 60%, #efeade 100%); }
+.screen.log { background: linear-gradient(180deg, #f3f6fb 0%, #eaf0f8 60%, #e4ecf6 100%); }
+.screen.quote { background: linear-gradient(180deg, #f0f8f7 0%, #e8f3f1 60%, #e1efec 100%); }
+.screen.users { background: linear-gradient(180deg, #f7f4fc 0%, #efeaf8 60%, #e9e3f5 100%); }
+.screen.trip { background: radial-gradient(110% 60% at 50% 0%, #f0f9f3 0%, #e6f2ec 55%, #dcebe4 100%); }
+.screen.endscr { background: radial-gradient(120% 80% at 50% 0%, #f9f9ee 0%, #eff6f0 55%, #e6f0ea 100%); }
+.screen.waitscr { background: linear-gradient(180deg, #f9f6ef 0%, #f1f3ea 60%, #eaf0e8 100%); }
+.screen.pin { background: linear-gradient(180deg, #f6f7f6 0%, #eef1ef 100%); }
