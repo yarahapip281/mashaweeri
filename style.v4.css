@@ -443,3 +443,8 @@ body { background: #eef2f1; }
 .viewbanner button{background:#fff;color:#1f3b63;border:0;border-radius:10px;padding:8px 12px;font-size:13px;font-weight:800}
 .openbtn{background:#e8f1ff;color:#1f3b63;border:1px solid #cddffb;border-radius:9px;padding:7px 9px;font-size:12px;font-weight:800}
 .openmsg{position:fixed;left:12px;right:12px;bottom:80px;z-index:70;background:#b32020;color:#fff;border-radius:12px;padding:12px;text-align:center;font-size:14px;font-weight:700}
+
+/* ---- v55: share the app ---- */
+.sharebtn{width:100%;margin-top:8px;background:#1f3b63;color:#fff;border:0;border-radius:14px;padding:14px;font-size:17px;font-weight:800}
+.sharebtn.ghost2{background:#eef2f8;color:#1f3b63;border:1px solid #d7dfeb;font-size:15px;padding:11px}
+.linkline{direction:ltr;text-align:left;word-break:break-all;opacity:.65;font-size:11px}
