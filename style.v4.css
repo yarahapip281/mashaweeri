@@ -300,3 +300,12 @@ button { font-family: inherit; }
 .ufoot { margin-top: 14px; display: flex; flex-direction: column; }
 
 .noperm { text-align: center; font-size: 15px; color: #b91c1c; margin: 16px 0 6px; line-height: 1.6; }
+
+/* v40: bottom navigation with names */
+.withnav { padding-bottom: 68px; }
+.bottomnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; display: flex; align-items: stretch; background: #fff; border-top: 1px solid #e6eaee; box-shadow: 0 -4px 14px rgba(20,40,30,.06); padding: 5px 4px calc(6px + env(safe-area-inset-bottom, 0px)); }
+.navbtn { flex: 1 1 0; display: flex; flex-direction: column; align-items: center; gap: 2px; border: 0; background: none; padding: 4px 2px; color: #6b7280; }
+.navbtn .navic { font-size: 17px; line-height: 1; }
+.navbtn .navtx { font-size: 10.5px; line-height: 1.25; font-weight: 600; }
+.navbtn.on { color: #2f8f4e; }
+.navbtn.on .navic { transform: translateY(-1px); }
