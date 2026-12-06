@@ -181,3 +181,7 @@ button { font-family: inherit; }
 .calc-in { width: 118px; min-height: 46px; border: 1px solid #dfe3e8; border-radius: 12px; text-align: center; font-size: 18px; font-family: inherit; background: #fbfcfd; color: #111827; }
 .calc-total { margin-top: 4px; background: #26374d; border-radius: 14px; padding: 12px; text-align: center; color: #f5c518; font-size: 34px; font-weight: 900; letter-spacing: -0.5px; }
 .calc-total span { font-size: 16px; font-weight: 700; }
+
+/* v21: quote = two fields + green استعلام button, results only after pressing */
+.quote .fare { margin: 2px 0 0; }
+.start:disabled { opacity: .72; }
