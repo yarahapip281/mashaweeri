@@ -1,0 +1,56 @@
+name: apk
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: web files into the app
+        run: |
+          mkdir -p www/assets
+          cp index.html app.v53.js style.v4.css manifest.webmanifest www/
+          cp icon-192.png icon-512.png www/ || true
+          cp -r assets/. www/assets/
+          ls -la www | head -20
+          du -sh www
+      - name: capacitor android project
+        run: |
+          npm init -y > /dev/null
+          npm i -D @capacitor/cli@6 > /dev/null
+          npm i @capacitor/core@6 @capacitor/android@6 > /dev/null
+          npx cap init Mashaweeri com.mashaweeri.app --web-dir www
+          npx cap add android
+      - name: permissions version signing
+        run: python3 tools/patch_android.py && grep -n "uses-permission" android/app/src/main/AndroidManifest.xml
+      - name: keystore
+        env:
+          KS_B64: ${{ secrets.KEYSTORE_B64 }}
+        run: |
+          echo "$KS_B64" | base64 -d > android/app/mashaweeri.jks
+          ls -l android/app/mashaweeri.jks
+      - name: build release apk
+        env:
+          KS_PASS: ${{ secrets.KEYSTORE_PASS }}
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+      - name: publish apk
+        run: cp android/app/build/outputs/apk/release/app-release.apk mashaweeri.apk && ls -l mashaweeri.apk
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: apk-latest
+          name: Mashaweeri APK
+          body: Built from ${{ github.sha }}
+          files: mashaweeri.apk
