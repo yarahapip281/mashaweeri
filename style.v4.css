@@ -203,3 +203,10 @@ button { font-family: inherit; }
 /* v28: quote waiting-hours row sits with the other fields */
 .quote .waitrow { margin: 0 14px; background: #fff; border-radius: 14px; padding: 10px 12px; }
 .quote .waitrow .row-fi input { width: 84px; text-align: center; font-size: 18px; font-weight: 700; }
+
+/* v30: settings tabs, توقف/انتظار button */
+.settabs { display: flex; gap: 8px; padding: 10px 14px 0; }
+.settab { flex: 1; min-height: 46px; border: 1px solid #dfe3e8; background: #fff; border-radius: 14px; font-size: 15px; font-weight: 700; color: #4b5563; }
+.settab.on { background: #1b2a41; color: #fff; border-color: #1b2a41; }
+.two button .sub { display: block; font-size: 12px; font-weight: 600; opacity: .95; margin-top: 2px; }
+.waitnote { margin: 10px 14px 0; background: #fff4e5; color: #b45309; border-radius: 12px; padding: 10px 12px; font-size: 13.5px; font-weight: 700; text-align: center; }
