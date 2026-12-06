@@ -15,7 +15,12 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+      - name: android sdk check
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          echo "ANDROID_SDK_ROOT=$ANDROID_SDK_ROOT"
+          ls "$ANDROID_HOME" 2>/dev/null | head
+          ls "$ANDROID_HOME/platforms" 2>/dev/null | head
       - name: web files into the app
         run: |
           mkdir -p www/assets
