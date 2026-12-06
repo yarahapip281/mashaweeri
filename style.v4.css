@@ -236,3 +236,6 @@ button { font-family: inherit; }
 .daysum-body { background: #fff; border-radius: 16px; padding: 10px 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
 .daysum .save { margin: 12px 0 0; }
 .daysum .save { width: 100%; }
+
+/* v35: open Google Maps from the home screen and from the trip screen */
+.mapsbtn { margin: 10px 14px 0; min-height: 52px; display: flex; align-items: center; justify-content: center; background: #fff; border: 1px solid #dfe3e8; border-radius: 16px; color: #1b2a41; font-size: 16px; font-weight: 800; text-decoration: none; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
