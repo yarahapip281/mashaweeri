@@ -253,3 +253,6 @@ button { font-family: inherit; }
 .map-hint { margin: 8px 0 0; text-align: center; font-size: 12.5px; color: #6b7280; }
 .map-actions { margin-top: 10px; display: flex; }
 .map-actions .start { flex: 1; }
+.mapwrap { position: relative; flex: 1; display: flex; min-height: 240px; }
+.mapwrap .mapbox { flex: 1; }
+.mapwrap .map-pin { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -100%); font-size: 36px; line-height: 1; pointer-events: none; z-index: 900; filter: drop-shadow(0 2px 3px rgba(0,0,0,.35)); }
