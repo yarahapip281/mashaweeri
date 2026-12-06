@@ -322,3 +322,64 @@ body { background: #eef2f1; }
 .screen.endscr { background: radial-gradient(120% 80% at 50% 0%, #f9f9ee 0%, #eff6f0 55%, #e6f0ea 100%); }
 .screen.waitscr { background: linear-gradient(180deg, #f9f6ef 0%, #f1f3ea 60%, #eaf0e8 100%); }
 .screen.pin { background: linear-gradient(180deg, #f6f7f6 0%, #eef1ef 100%); }
+
+
+/* v42: road / driving backgrounds — CSS only, quiet enough for the numbers */
+body { background: #eef2f1; }
+.screen, .authwrap { min-height: 100vh; }
+.screen.home {
+  background:
+    radial-gradient(90% 40% at 50% 100%, rgba(120,160,140,.16) 0%, rgba(120,160,140,0) 70%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.85) 0 18px, rgba(255,255,255,0) 18px 44px) bottom 26px left 0 / 100% 5px no-repeat,
+    linear-gradient(180deg, #f2f8f5 0%, #eaf2f0 55%, #dfe9e8 100%);
+}
+.screen.settings {
+  background:
+    repeating-linear-gradient(45deg, rgba(70,80,90,.045) 0 2px, rgba(0,0,0,0) 2px 9px),
+    linear-gradient(180deg, #faf7f1 0%, #f2eee5 100%);
+}
+.screen.log {
+  background:
+    repeating-linear-gradient(90deg, rgba(40,60,90,.07) 0 14px, rgba(0,0,0,0) 14px 30px) bottom left 0 / 100% 46px no-repeat,
+    repeating-linear-gradient(90deg, rgba(40,60,90,.05) 0 22px, rgba(0,0,0,0) 22px 40px) bottom left 0 / 100% 84px no-repeat,
+    linear-gradient(180deg, #f4f7fc 0%, #e9eff8 100%);
+}
+.screen.quote {
+  background:
+    repeating-linear-gradient(0deg, rgba(40,120,110,.05) 0 1px, rgba(0,0,0,0) 1px 34px),
+    repeating-linear-gradient(90deg, rgba(40,120,110,.05) 0 1px, rgba(0,0,0,0) 1px 34px),
+    linear-gradient(180deg, #eff8f6 0%, #e4f1ee 100%);
+}
+.screen.users {
+  background:
+    repeating-linear-gradient(115deg, rgba(90,70,140,.06) 0 3px, rgba(0,0,0,0) 3px 26px),
+    linear-gradient(180deg, #f7f4fc 0%, #ede8f7 100%);
+}
+.screen.trip {
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.9) 0 22px, rgba(255,255,255,0) 22px 52px) bottom 18px left 0 / 100% 6px no-repeat,
+    radial-gradient(80% 30% at 50% 100%, rgba(60,110,90,.14) 0%, rgba(60,110,90,0) 75%),
+    linear-gradient(180deg, #eff8f2 0%, #e2f0e9 60%, #d8e9e2 100%);
+}
+.screen.endscr {
+  background:
+    radial-gradient(70% 34% at 50% 100%, rgba(230,180,110,.22) 0%, rgba(230,180,110,0) 70%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,.8) 0 16px, rgba(255,255,255,0) 16px 40px) bottom 14px left 0 / 100% 5px no-repeat,
+    linear-gradient(180deg, #faf8ee 0%, #f2f4ea 55%, #e6efe6 100%);
+}
+.screen.waitscr {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(255,205,110,.22) 0%, rgba(255,205,110,0) 45%),
+    radial-gradient(circle at 82% 8%, rgba(255,205,110,.16) 0%, rgba(255,205,110,0) 45%),
+    linear-gradient(180deg, #f8f6ef 0%, #eef1e8 100%);
+}
+.screen.pin { background: linear-gradient(180deg, #f6f7f6 0%, #ecefed 100%); }
+.authwrap {
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.55) 0 14px, rgba(255,255,255,0) 14px 34px) bottom 30px left 0 / 100% 4px no-repeat,
+    repeating-linear-gradient(90deg, rgba(255,255,255,.35) 0 8px, rgba(255,255,255,0) 8px 22px) bottom 12px left 0 / 100% 3px no-repeat,
+    radial-gradient(circle at 22% 22%, rgba(255,210,120,.22) 0%, rgba(255,210,120,0) 40%),
+    radial-gradient(circle at 78% 16%, rgba(150,200,255,.18) 0%, rgba(150,200,255,0) 42%),
+    linear-gradient(180deg, #1d2a3a 0%, #24384a 55%, #2f4a52 100%);
+}
+.authwrap .authcard { box-shadow: 0 10px 30px rgba(0,0,0,.28); }
