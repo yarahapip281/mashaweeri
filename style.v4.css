@@ -119,3 +119,9 @@ button { font-family: inherit; }
 .endscr .head { justify-content: center; }
 .endtitle { font-size: 18px; color: #15803d; }
 .wideg { margin: 10px 14px 0; }
+.endstats { margin: 12px 14px 0; background: #fff; border-radius: 18px; padding: 6px 16px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.endrow { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #f1f3f5; }
+.endrow:last-child { border-bottom: 0; }
+.endrow span { font-size: 15px; color: #6b7280; }
+.endrow b { font-size: 26px; font-weight: 900; color: #111827; }
+.endscr .fare { margin-top: 12px; }
