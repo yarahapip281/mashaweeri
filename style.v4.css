@@ -94,3 +94,16 @@ button { font-family: inherit; }
 .mrow.big b { color: #15803d; font-size: 19px; }
 .modal-card .end { min-height: 54px; border: 0; border-radius: 14px; background: #e8474b; color: #fff; font-size: 17px; font-weight: 800; }
 .ghost { min-height: 48px; border: 1px solid #dfe3e8; background: #fbfcfd; border-radius: 14px; font-size: 15px; }
+
+/* ---- v12: no embedded map ---- */
+.head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; background: #fff; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.head.trip-head { justify-content: space-between; }
+.gear2 { width: 46px; height: 46px; border-radius: 50%; border: 1px solid #e5e7eb; background: #fbfcfd; font-size: 21px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.loc { display: flex; flex-direction: column; gap: 2px; }
+.loc b { font-size: 15px; color: #111827; }
+.loc small { font-size: 12px; color: #6b7280; direction: ltr; text-align: right; }
+.gmaps { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; border-radius: 14px; background: #1a73e8; color: #fff; text-decoration: none; font-size: 16px; font-weight: 700; }
+.gmaps.wide { margin: 12px 14px 0; min-height: 56px; }
+.track { position: static; display: inline-block; }
+.backmap { position: static; }
+.tip { text-align: center; padding: 0 20px; }
