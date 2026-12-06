@@ -235,3 +235,4 @@ button { font-family: inherit; }
 .daysum-head { text-align: center; font-size: 17px; font-weight: 900; color: #26374d; padding: 4px 0 10px; }
 .daysum-body { background: #fff; border-radius: 16px; padding: 10px 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
 .daysum .save { margin: 12px 0 0; }
+.daysum .save { width: 100%; }
