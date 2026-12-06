@@ -210,3 +210,28 @@ button { font-family: inherit; }
 .settab.on { background: #1b2a41; color: #fff; border-color: #1b2a41; }
 .two button .sub { display: block; font-size: 12px; font-weight: 600; opacity: .95; margin-top: 2px; }
 .waitnote { margin: 10px 14px 0; background: #fff4e5; color: #b45309; border-radius: 12px; padding: 10px 12px; font-size: 13.5px; font-weight: 700; text-align: center; }
+
+/* v31: no waiting during the trip — hours are typed after «إنهاء»; delete a wrong trip from the log */
+.waitscr .head { justify-content: center; }
+.waitscr .payrow { margin: 12px 14px 0; background: #fff; border-radius: 16px; padding: 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.waitscr .payrow .row-label { font-size: 15.5px; font-weight: 800; color: #1b1f24; }
+.waitscr .payrow .row-label small { display: block; margin-top: 2px; font-size: 12px; color: #8a939f; font-weight: 400; }
+.waitscr .payrow .row-fi input { width: 110px; min-height: 52px; font-size: 26px; font-weight: 900; text-align: center; border: 1px solid #dfe3e8; border-radius: 14px; background: #fbfcfd; }
+.waitscr .fine { text-align: center; margin: 10px 14px 0; }
+.tline .trow { align-items: center; }
+.tdel { flex: 0 0 auto; border: 1px solid #f3c9c9; background: #fff5f5; color: #b91c1c; border-radius: 10px; padding: 5px 10px; font-size: 12.5px; font-weight: 700; font-family: inherit; }
+.tdel.on { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+
+/* v31: log — day/month switch, delete a trip, month chips */
+.logtabs { padding-top: 10px; }
+.mchip { width: auto; min-width: 96px; padding: 8px 12px; }
+.mchip .cnum { font-size: 13.5px; }
+.daytot .drow { display: flex; justify-content: space-between; font-size: 14.5px; color: #4b5563; padding: 5px 0; }
+.daytot .drow b { color: #111827; font-weight: 800; }
+
+/* v31: end-of-day summary sheet */
+.daysum { position: fixed; inset: 0; background: rgba(15,23,42,.55); display: flex; align-items: flex-end; justify-content: center; z-index: 60; padding: 12px; }
+.daysum-card { width: 100%; max-width: 420px; max-height: 88vh; overflow-y: auto; background: #f6f7f9; border-radius: 22px; padding: 14px 14px 16px; box-shadow: 0 18px 40px rgba(2,6,23,.35); }
+.daysum-head { text-align: center; font-size: 17px; font-weight: 900; color: #26374d; padding: 4px 0 10px; }
+.daysum-body { background: #fff; border-radius: 16px; padding: 10px 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.daysum .save { margin: 12px 0 0; }
