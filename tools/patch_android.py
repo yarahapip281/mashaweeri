@@ -14,18 +14,20 @@ open(m, 'w').write(s)
 g = 'android/app/build.gradle'
 s = open(g).read()
 s = s.replace('versionCode 1', 'versionCode 53').replace('versionName "1.0"', 'versionName "1.53"')
-sign = """signingConfigs {
+if 'signingConfigs' not in s:
+    sign = """    signingConfigs {
         release {
-            storeFile file("../mashaweeri.jks")
+            storeFile file("mashaweeri.jks")
             storePassword System.getenv("KS_PASS")
             keyAlias "mashaweeri"
             keyPassword System.getenv("KS_PASS")
         }
     }
-    buildTypes {"""
-s = s.replace('buildTypes {', sign, 1)
-s = s.replace('release {', 'release {\n            signingConfig signingConfigs.release', 1)
+"""
+    s = s.replace('    buildTypes {', sign + '    buildTypes {', 1)
+    s = re.sub(r'(buildTypes\s*\{\s*release\s*\{)', r'\1\n            signingConfig signingConfigs.release', s, count=1)
 open(g, 'w').write(s)
+print('signingConfigs:', s.count('signingConfigs'), '| wired:', 'signingConfig signingConfigs.release' in s, '| versionCode 53:', 'versionCode 53' in s)
 
 st = 'android/app/src/main/res/values/strings.xml'
 t = open(st).read()
