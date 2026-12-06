@@ -172,3 +172,12 @@ button { font-family: inherit; }
 .gpsdot { margin-inline-start: auto; margin-inline-end: 6px; width: 9px; height: 9px; border-radius: 50%; background: #f59e0b; flex: 0 0 auto; }
 .gpsdot.ok { background: #22a45d; }
 .gpsdot.denied, .gpsdot.off, .gpsdot.fail { background: #e8474b; }
+
+/* ---- v19: manual km x price calculator on the quote screen ---- */
+.calc { background: #fff; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+.calc-title { font-size: 15px; font-weight: 800; color: #26374d; }
+.calc-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.calc-label { font-size: 14.5px; color: #4b5563; }
+.calc-in { width: 118px; min-height: 46px; border: 1px solid #dfe3e8; border-radius: 12px; text-align: center; font-size: 18px; font-family: inherit; background: #fbfcfd; color: #111827; }
+.calc-total { margin-top: 4px; background: #26374d; border-radius: 14px; padding: 12px; text-align: center; color: #f5c518; font-size: 34px; font-weight: 900; letter-spacing: -0.5px; }
+.calc-total span { font-size: 16px; font-weight: 700; }
