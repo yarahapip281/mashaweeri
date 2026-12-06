@@ -146,3 +146,9 @@ button { font-family: inherit; }
 .drow.big b { font-size: 19px; color: #111827; }
 .drow.profit { border-top: 1px solid #eef1f4; margin-top: 6px; padding-top: 8px; font-size: 15px; }
 .drow.profit b { color: #15803d; font-size: 19px; }
+
+/* ---- v17: two ways to start, chosen on the home screen ---- */
+.modes { display: flex; gap: 8px; background: #eef1f5; border-radius: 14px; padding: 5px; }
+.mode { flex: 1; min-height: 46px; border: 0; border-radius: 11px; background: transparent; color: #4b5563; font-size: 15px; font-weight: 700; }
+.mode.on { background: #fff; color: #111827; box-shadow: 0 1px 4px rgba(16,24,40,.12); }
+.arrive-note { margin: 0; background: #fff; border-radius: 14px; padding: 12px 14px; font-size: 13.5px; color: #4b5563; line-height: 1.7; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
